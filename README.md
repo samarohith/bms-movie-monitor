@@ -7,17 +7,16 @@ notifications when the movie is listed or when BookMyShow blocks access.
 
 ## Monitoring configuration
 
-  Setting            Value
-  ------------------ -----------------------------------------------
-  Movie              Avengers: Doomsday
-  City               Bengaluru
-  Cinema             Swagath ShankarNag (ONYX) LED Cinema, MG Road
-  Cinema code        `SSNR`
-  Dates              December 17 and 18, 2026
-  Polling interval   5 minutes
-  Notifications      Telegram
-  Database           None
-
+| Setting | Value |
+|---|---|
+| Movie | Avengers: Doomsday |
+| City | Bengaluru |
+| Cinema | Swagath ShankarNag (ONYX) LED Cinema, MG Road |
+| Cinema code | `SSNR` |
+| Dates | December 17 and 18, 2026 |
+| Polling interval | 5 minutes |
+| Notifications | Telegram |
+| Database | None |
 ## How it works
 
 1.  Launches a fresh Chromium browser.
